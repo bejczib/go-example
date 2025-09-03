@@ -20,6 +20,7 @@ import (
 	"runtime/debug"
 	"strings"
 )
+fmt.Println(cica)
 
 func usage() {
 	fmt.Fprintf(os.Stderr, "usage: helloserver [options]\n")
